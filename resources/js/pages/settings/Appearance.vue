@@ -7,12 +7,12 @@ import { type BreadcrumbItem } from '@/types';
 
 import AppLayout from '@/layouts/AppLayout.vue';
 import SettingsLayout from '@/layouts/settings/Layout.vue';
-import { appearance } from '@/routes';
-
+// Update this import to match the actual export from '@/routes'
+// Replace with the correct import or use a static URL if needed
 const breadcrumbItems: BreadcrumbItem[] = [
     {
         title: 'Appearance settings',
-        href: appearance().url,
+        href: '/settings/appearance', // Use the actual route path here
     },
 ];
 </script>
